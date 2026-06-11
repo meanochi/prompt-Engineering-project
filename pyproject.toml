@@ -1,0 +1,13 @@
+[project]
+name = "cli-agent"
+version = "0.1.0"
+description = "Natural language to CLI command agent — Prompt Engineering project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.30.0",
+    "gradio>=4.44.0",
+]
+
+[tool.uv]
+dev-dependencies = []
